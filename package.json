@@ -1,0 +1,26 @@
+{
+  "name": "atomix.c",
+  "version": "1.2019.6",
+  "description": "Portable, single-file, wait-free atomic sound mixing library utilizing SSE-accelerated mixing; BareRose (2018).",
+  "keywords": [
+    "c",
+    "library",
+    "audio",
+    "mixing",
+    "atomic",
+    "wait-free",
+    "sse",
+    "portable",
+    "single-file"
+  ],
+  "homepage": "https://github.com/nodef/atomix.c#readme",
+  "bugs": {
+    "url": "https://github.com/nodef/atomix.c/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nodef/atomix.c.git"
+  },
+  "license": "CC0-1.0",
+  "main": "atomix.h"
+}
